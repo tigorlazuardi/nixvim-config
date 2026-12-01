@@ -1,5 +1,6 @@
-# Docker + Markdown (#38). Linters (hadolint, markdownlint-cli2) are already
-# wired in nvim-lint (#26); the dockerfile grammar comes from #10.
+# Docker + Markdown (#38). markdownlint-cli2 is wired in nvim-lint (#26); the
+# dockerfile grammar comes from #10. ponytail: hadolint dropped (Haskell build
+# broken on nixpkgs 27.05); re-add `dockerfile = [ "hadolint" ]` in nvim-lint.nix when fixed.
 # - dockerls + docker_compose_language_service from nixpkgs.
 # - marksman stays off: nothing enables it (the owner's old config disabled it).
 # - render-markdown (own input, lazy ft) with the LazyVim opts and a

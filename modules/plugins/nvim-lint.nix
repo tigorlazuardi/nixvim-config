@@ -23,7 +23,6 @@
         nix = lib.mkDefault [ "statix" ];
         sh = lib.mkDefault [ "shellcheck" ];
         markdown = lib.mkDefault [ "markdownlint-cli2" ];
-        dockerfile = lib.mkDefault [ "hadolint" ];
         # nixvim drops empty lists; `go = {}` is set explicitly in luaConfig.post.
       };
       # Replace the default BufWritePost-only trigger with ours below.
