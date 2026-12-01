@@ -48,6 +48,8 @@ inputs:
     enable = lib.mkDefault true;
     nixpkgs.pkgs = lib.mkDefault pkgs;
     defaultEditor = lib.mkDefault true;
+    # ponytail: nixvim main still 26.11 while nixpkgs-unstable is 27.05; drop when nixvim cuts 27.05.
+    version.enableNixpkgsReleaseCheck = lib.mkDefault false;
     # Bake the generated init into the wrapped nvim package itself, so
     # packages.default is self-contained (init otherwise lands in the
     # consumer's xdg.configFile only).
