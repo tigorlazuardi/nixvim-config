@@ -694,6 +694,7 @@
         "persistence.nvim": "persistence.nvim",
         "plenary.nvim": "plenary.nvim",
         "render-markdown.nvim": "render-markdown.nvim",
+        "rose-pine": "rose-pine",
         "snacks.nvim": "snacks.nvim",
         "telescope.nvim": "telescope.nvim",
         "tiny-inline-diagnostic.nvim": "tiny-inline-diagnostic.nvim",
@@ -703,6 +704,22 @@
         "ts-comments.nvim": "ts-comments.nvim",
         "which-key.nvim": "which-key.nvim",
         "yanky.nvim": "yanky.nvim"
+      }
+    },
+    "rose-pine": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1778858513,
+        "narHash": "sha256-uFIave5TaC5WJj6zPrb3OBJKM/Z8tnhNoeIGaHJFym0=",
+        "owner": "rose-pine",
+        "repo": "neovim",
+        "rev": "ff483051a47e27d84bdef47703538df1ed9f4a47",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rose-pine",
+        "repo": "neovim",
+        "type": "github"
       }
     },
     "snacks.nvim": {

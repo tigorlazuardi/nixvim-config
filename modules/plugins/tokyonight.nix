@@ -2,11 +2,7 @@
 { lib, mkPlugin, ... }:
 {
   programs.nixvim = {
-    # mkForce: two colorscheme modules are enabled (catppuccin is the lazy
-    # alternative), so the plain priorities of both nixvim colorscheme
-    # modules collide. Consumers switch the DEFAULT colorscheme with
-    # lib.mkForce too; runtime switch: :colorscheme catppuccin.
-    colorscheme = lib.mkForce "tokyonight";
+    # Lazy alternative; default colorscheme is set in rose-pine.nix.
     colorschemes.tokyonight = {
       enable = lib.mkDefault true;
       package = mkPlugin "tokyonight.nvim" {
@@ -20,6 +16,12 @@
           sidebars = "transparent";
           floats = "transparent";
         };
+        # Subtle inlay hints: no bg block, dim fg, italic.
+        on_highlights.__raw = ''
+          function(hl, c)
+            hl.LspInlayHint = { bg = "NONE", fg = c.dark3, italic = true }
+          end
+        '';
       };
     };
   };

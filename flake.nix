@@ -165,6 +165,10 @@
       url = "github:MeanderingProgrammer/render-markdown.nvim";
       flake = false;
     };
+    rose-pine = {
+      url = "github:rose-pine/neovim";
+      flake = false;
+    };
     "snacks.nvim" = {
       url = "github:folke/snacks.nvim";
       flake = false;

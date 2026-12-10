@@ -7,6 +7,7 @@
   imports = [
     ./lz-n.nix
     ./tokyonight.nix
+    ./rose-pine.nix
     ./treesitter.nix
     ./treesitter-textobjects.nix
     ./ts-comments.nix
