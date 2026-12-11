@@ -10,6 +10,7 @@ pkgs.runCommand "nvim-rust-behaviour"
     git init -q
     printf '[package]\nname = "x"\nversion = "0.1.0"\nedition = "2021"\n' > Cargo.toml
     printf 'fn main() {\n    let x:i32=1;\n    let _y: u8 = "s";\n    let _ = x;\n}\n' > src/main.rs
+    printf 'fn q() {\n    let _ = sqlx::query_scalar!(r#"SELECT 1"#);\n    let _ = other!("SELECT 2");\n}\n' > src/sql.rs
     cat > $HOME/probe.lua <<'LUA'
     local function ok(c, m) if not c then error("FAIL: " .. m) end end
     local function main()
@@ -17,6 +18,11 @@ pkgs.runCommand "nvim-rust-behaviour"
       -- the crash from the bug report: FileType must find a rust parser
       ok(vim.treesitter.language.add("rust"), "rust parser")
       ok(vim.treesitter.highlighter.active[vim.api.nvim_get_current_buf()] ~= nil, "treesitter highlight active")
+      -- sqlx macros get SQL injected; other macros do not
+      vim.cmd("edit src/sql.rs")
+      local rp = vim.treesitter.get_parser(0, "rust"); rp:parse(true)
+      ok(rp:children().sql and #rp:children().sql:trees() == 1, "sqlx sql injection (exactly 1 tree)")
+      vim.cmd("edit src/main.rs")
       ok(vim.wait(60000, function() return #vim.lsp.get_clients({ bufnr = 0, name = "rust_analyzer" }) > 0 end, 100), "rust_analyzer attach")
       ok(vim.wait(90000, function() return #vim.diagnostic.get(0, { severity = vim.diagnostic.severity.ERROR }) > 0 end, 200), "type error diagnostic")
       local s = vim.lsp.get_clients({ bufnr = 0, name = "rust_analyzer" })[1].config.settings["rust-analyzer"]

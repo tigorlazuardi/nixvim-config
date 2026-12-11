@@ -55,6 +55,7 @@ in
           regex
           ron
           rust
+          sql
           toml
           svelte
           tsx
