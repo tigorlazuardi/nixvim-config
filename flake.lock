@@ -3,11 +3,11 @@
     "SchemaStore.nvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1797958837,
-        "narHash": "sha256-DrPIAlSelZN2wh/AttYy402FIZrVq1Nz+XHZEJbfmy0=",
+        "lastModified": 1797987652,
+        "narHash": "sha256-dv1vAl4S2f7r0xrk7nwutwouEaEZvllOLBfVIiutfec=",
         "owner": "b0o",
         "repo": "SchemaStore.nvim",
-        "rev": "3a9dea9448259063ca79554e8ddec0f8fe1e8015",
+        "rev": "e9f1142c36e2e609ddbd20fbd657d7bc1eb96735",
         "type": "github"
       },
       "original": {
@@ -167,11 +167,11 @@
     "flutter-tools.nvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1797847376,
-        "narHash": "sha256-u+b0ovjg+vX5DKLUI59woFBuOIpNQdWsyySGac8FBIc=",
+        "lastModified": 1798027240,
+        "narHash": "sha256-Ji1865Q3FA2oGO+arjWHCnCRHjhsUuDgIGq9U+1TaU0=",
         "owner": "nvim-flutter",
         "repo": "flutter-tools.nvim",
-        "rev": "b45e6ee72636469a2752dfebb8f35106f0b517c4",
+        "rev": "3767461a36cf4c9148859e261db864508ccb951c",
         "type": "github"
       },
       "original": {
@@ -251,11 +251,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797947730,
-        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
+        "lastModified": 1798047849,
+        "narHash": "sha256-2i31FPtlkkKcV4AMkHLDzn9FttfS43mB614vQ1CWMcY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+        "rev": "ed41c13dd52700787c21d860c1a916e142d2bd44",
         "type": "github"
       },
       "original": {
@@ -299,11 +299,11 @@
     "lazydev.nvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1773496496,
-        "narHash": "sha256-Tsg1wNdySi6nK00sq1qDBRkRRlpdMCXVToDJ1SiqnPQ=",
+        "lastModified": 1798021514,
+        "narHash": "sha256-QjcIQxkAOotMKaTS2fOG8P5V+XPYaFx/uG5bER79CTI=",
         "owner": "folke",
         "repo": "lazydev.nvim",
-        "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
+        "rev": "0583847fc59842925555f133113fe920dbce07c8",
         "type": "github"
       },
       "original": {
@@ -463,11 +463,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796767873,
-        "narHash": "sha256-x3cu6AZKei3BG8NfQTQ0jX06tDyxgHGB1hl9WzNx1ug=",
+        "lastModified": 1798047562,
+        "narHash": "sha256-sEwuYSlubCO4eXdYEY+uysM3dIaKHN8bCd1wSF6P1SM=",
         "owner": "nix-community",
         "repo": "nixvim",
-        "rev": "7a670a66c735f4d27b61975625582d535ae85644",
+        "rev": "073d2ee99c5de9550b2b9ee597abf9dd7eadefca",
         "type": "github"
       },
       "original": {
