@@ -83,11 +83,11 @@
     },
     "crane": {
       "locked": {
-        "lastModified": 1797626930,
-        "narHash": "sha256-nyuiKlVSUR0uSPxoChkjRiOyr9zib9OAqIDFeCLYntU=",
+        "lastModified": 1798606803,
+        "narHash": "sha256-r7jU7z5o2wDXeO22PmBfFRp/z1HHUij20sVSKat+RNI=",
         "owner": "ipetkov",
         "repo": "crane",
-        "rev": "d34be037e76a38deabf3b0e5605781e667f806f0",
+        "rev": "4686550ff7a79ed02bde8837276354f25a9a88fd",
         "type": "github"
       },
       "original": {
@@ -251,11 +251,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798573129,
-        "narHash": "sha256-+akzL40jdH0rJhOE1eeWabsnyaHXvb7yHxktn0v2xb4=",
+        "lastModified": 1798625128,
+        "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "20766afc95ef131102f8711d0f8f3b36afcb716d",
+        "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
         "type": "github"
       },
       "original": {
@@ -427,11 +427,11 @@
     "neotest-golang": {
       "flake": false,
       "locked": {
-        "lastModified": 1795333490,
-        "narHash": "sha256-Htwl+MMc4FGiv5NaqUfG+rfKJy5hOST4WxXwiqG4TZg=",
+        "lastModified": 1798662620,
+        "narHash": "sha256-Q+kZJ742svO3UdIdDA3p/leRz0kyyISxDCEYlOEGtME=",
         "owner": "fredrikaverpil",
         "repo": "neotest-golang",
-        "rev": "328186b65409afc85412295e7583537d75003ece",
+        "rev": "00fb1dd00731df3c1332e396d901a13ead44361d",
         "type": "github"
       },
       "original": {
@@ -442,11 +442,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798465808,
-        "narHash": "sha256-R8a1KR9nCLLKNBob20JM3KihzL5r6rT0UgBOqxfIKhw=",
-        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "lastModified": 1798585937,
+        "narHash": "sha256-LNNNUudYrY2Rjkjh9I+2lI4ZL5zYsYkN26Wcy152fX0=",
+        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1153835.c4761e97a7a1/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1155246.0a961f2ba865/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -527,11 +527,11 @@
     "nvim-lspconfig": {
       "flake": false,
       "locked": {
-        "lastModified": 1798501068,
-        "narHash": "sha256-sVwxr2YkYf8LwA7IfIdZfeLjSzyKucrCjO8k4Mb6t5w=",
+        "lastModified": 1798657532,
+        "narHash": "sha256-zEZuFDfq48RbThhJ73jfQ8SGxBExXkca306+MLgSyQg=",
         "owner": "neovim",
         "repo": "nvim-lspconfig",
-        "rev": "57a0b8f0d20062ba0f8bf821f02eec96c99461d9",
+        "rev": "37967137030908f63fe654affe22d71cd2abf7d1",
         "type": "github"
       },
       "original": {
